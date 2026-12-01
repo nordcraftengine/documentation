@@ -35,6 +35,8 @@ To set canvas styles for the component or page you have open:
 2. In the right panel, switch from the [kbd]Data[kbd] tab to the [kbd]Canvas style[kbd] tab
 3. Set the styles you want to apply to the canvas
 
+![The Nordcraft editor with no element selected and the Canvas style tab highlighted in the right panel, showing sections for CSS variables, Layout, Typography and Background.|16/9](component-canvas-style.webp 'Canvas style tab'){https://editor.nordcraft.com/projects/docs_examples/branches/main/components/screenshot-page?mode=design&canvas-tool=select&selection=canvas&rightpanel=style}
+
 The canvas style tab has the following sections:
 
 - **CSS variables**: Click [kbd]+[kbd] to define [CSS variables](/styling/conditional-styles#css-variables) that are available to everything on the canvas
@@ -51,6 +53,8 @@ To set default canvas styles:
 1. Click the [kbd]Config[kbd] button in the [project sidebar](/the-editor/project-sidebar)
 2. Expand the **Default canvas styles** section in the project config
 3. Set the CSS variables, typography and background you want to apply to every canvas
+
+![The Nordcraft editor with the project config open in the left sidebar and the Default canvas styles section highlighted, showing sections for CSS variables, Typography and Background.|16/9](default-canvas-style.webp 'Default canvas styles'){https://editor.nordcraft.com/projects/docs_examples/branches/main/components/screenshot-page?mode=design&rightpanel=style&canvas-tool=select&leftpanel=config}
 
 ## How canvas styles are combined
 
