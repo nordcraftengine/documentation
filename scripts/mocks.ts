@@ -172,6 +172,8 @@ export async function setupPageMocks(page: Page) {
         { key: 'learn-about-workflows', value: 'Done' },
         { key: 'learn-about-branches', value: 'Done' },
         { key: 'learn-about-formula-editor', value: 'Done' },
+        { key: 'learn-about-canvas-styles-project', value: 'Done' },
+        { key: 'learn-about-canvas-styles', value: 'Done' },
       ]),
     })
   })
