@@ -144,6 +144,14 @@ To see how issue rules are implemented, visit the [Nordcraft GitHub repository](
 | **[Unknown set URL parameters](https://github.com/nordcraftengine/nordcraft/blob/main/packages/search/src/rules/issues/routing/unknownSetUrlParametersRule.ts)**        | Warning  |     No     | Finds actions that try to set one or multiple URL parameters (path or query) that do not exist. |
 | **[Unknown URL parameter](https://github.com/nordcraftengine/nordcraft/blob/main/packages/search/src/rules/issues/routing/unknownUrlParameterRule.ts)**                 | Error    |     No     | Finds references to URL parameters that do not exist.                                           |
 
+## Scenarios
+
+| Rule                                                                                                                                                                             | Severity |      Auto fixes      | Description                                                                                                                                       |
+| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- | :------------------: | ------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **[Duplicate default test scenario](https://github.com/nordcraftengine/nordcraft/blob/main/packages/search/src/rules/issues/testScenarios/duplicateDefaultTestScenarioRule.ts)** | Warning  | Delete the reference | Flags components or pages where more than one scenario is marked as default. Only one scenario should be marked as default.                       |
+| **[Unknown test scenario context](https://github.com/nordcraftengine/nordcraft/blob/main/packages/search/src/rules/issues/testScenarios/unknownTestScenarioContextRule.ts)**     | Error    | Delete the reference | Flags scenarios that reference an unsubscribed context provider, a missing provider component, or a scenario that does not exist on the provider. |
+| **[Unknown test scenario data](https://github.com/nordcraftengine/nordcraft/blob/main/packages/search/src/rules/issues/testScenarios/unknownTestScenarioDataRule.ts)**           | Error    | Delete the reference | Flags scenarios that override an attribute, variable, API, path parameter, or query parameter that does not exist on the component or page.       |
+
 ## Miscellaneous
 
 | Rule                                                                                                                                                           | Severity |       Auto fixes       | Description                                                                                                           |

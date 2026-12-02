@@ -54,6 +54,10 @@ When you enable this, the selected formulas and workflows become available in th
 When multiple ancestor components provide the same context, the closest ancestor takes precedence.
 :::
 
+::: tip
+You can define [scenarios](/the-editor/scenarios#contexts) on a context provider and switch between them when previewing any component that subscribes to that context.
+:::
+
 ## Example
 
 The following example shows how to set up and use contexts with a simple counter implementation. One counter demonstrates a provider that exposes count and increments through context, while the other shows the same counter built with attribute passing for comparison.

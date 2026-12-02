@@ -57,3 +57,7 @@ All HTML anchor tag links (`<a>`) in the canvas open in a new tab. To test links
 ## Canvas styles
 
 You can change the layout, background and typography of the canvas to preview components in the context they are used in, without changing the components themselves. Set canvas styles for a single component or page in the right panel, or set defaults for your whole project in the project config. See [canvas styles](/the-editor/canvas-styles) for details.
+
+## Scenarios
+
+You can define named scenarios to preview a component or page with different mock attributes, variables, URL parameters, API responses, and context states directly on the canvas. Switch between scenarios or edit them from the dropdown in the canvas top bar. See [scenarios](/the-editor/scenarios) for details.

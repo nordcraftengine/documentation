@@ -55,6 +55,10 @@ You can access any defined component attributes inside any formula within the co
 The test value for component attributes is only used while editing your component in the editor. This test value has no impact on how your component will behave when used in other components or pages, or on your live website in production.
 :::
 
+::: tip
+To preview a component across multiple combinations of attribute values, variables, API states, and contexts, create [scenarios](/the-editor/scenarios) from the canvas top bar.
+:::
+
 ### Adding events
 
 ![An onClick event is defined in the events list in the right panel. The event dialog is open, showing a test value of an object representing a JavaScript event.|16/9](set-up-an-event.webp 'Set up an event'){https://editor.nordcraft.com/projects/docs_examples/branches/main/components/screenshot-card-container?canvas-width=800&rightpanel=style&selection=events.0&canvas-height=800}
