@@ -54,5 +54,5 @@ When switching to Ship mode, the bottom bar expands into a publishing dock:
 - **Publish on Discord**: An optional toggle for projects integrated with Discord notification webhooks.
 
 ::: tip
-You can also toggle full-screen Interactive mode at any time with [kbd]Cmd/Ctrl[kbd] + [kbd]I[kbd] to preview and test your application without any editor chrome.
+You can also toggle Interactive mode at any time with [kbd]Cmd/Ctrl[kbd] + [kbd]I[kbd] to test your application and inspect runtime values and events in the [Live state](/the-editor/live-state) panel.
 :::

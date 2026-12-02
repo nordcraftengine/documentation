@@ -19,6 +19,10 @@ The data panel is only visible when no element is selected. Press [kbd]Escape[kb
 Next to the [kbd]Data[kbd] tab, the [kbd]Canvas style[kbd] tab lets you set the layout, background and typography of the canvas behind the current page or component. See [canvas styles](/the-editor/canvas-styles) for details.
 :::
 
+::: tip
+To inspect real-time values for attributes, variables, APIs, contexts, URL parameters, and triggered component events while testing, switch to Interactive mode ([kbd]Cmd/Ctrl[kbd] + [kbd]I[kbd]) to open the [Live state](/the-editor/live-state) panel.
+:::
+
 ## Structure
 
 The data panel is split into several sections tailored to specific functionality.
