@@ -24,6 +24,8 @@ Scenarios only apply while previewing in the Nordcraft editor. They are excluded
 
 The scenario selector appears on the left side of the canvas top bar, displaying the name of the active scenario or **No scenario** when none is active.
 
+![The Nordcraft editor with the scenario dropdown open in the canvas top bar, showing available scenarios and the Edit scenarios action.|16/9](scenarios-menu.webp 'Scenario dropdown'){https://editor.nordcraft.com/projects/docs_examples/branches/main/components/screenshot-card-container?mode=design&canvas-tool=select&canvas-width=800&canvas-height=800}
+
 1. Click the scenario dropdown in the canvas top bar
 2. Select a scenario from the list to apply it immediately to the canvas
 
@@ -41,6 +43,8 @@ Nordcraft creates **Scenario 1**, marks it as the **Default** scenario, fills it
 ### Opening the scenario editor
 
 When a component or page already has at least one scenario, open the scenario dropdown in the canvas top bar and click [kbd]Edit scenarios[kbd] to open the draggable **Edit scenarios** dialog.
+
+![The Edit scenarios dialog open in the Nordcraft editor, showing the scenario list on the left and override sections on the right.|16/9](scenario-editor.webp 'Edit scenarios dialog'){https://editor.nordcraft.com/projects/docs_examples/branches/main/components/screenshot-card-container?mode=design&canvas-tool=select&selection=testScenarios&canvas-width=800&canvas-height=800}
 
 The dialog has two areas:
 
@@ -96,6 +100,10 @@ Available on **components and pages**. Override the state of any [API](/connecti
   - `headers`: Mock HTTP response headers as a JSON object
   - `performance`: Mock request timing values (`requestStart`, `responseStart`, `responseEnd`)
   - `debug`: Optional debug payload for the API response
+
+::: warning
+Do not store sensitive data, such as access tokens, API keys, passwords, or real user data, in API response overrides. Scenario data is saved in your project files and is visible to everyone with access to the project (and publicly in public projects). Always use mock or anonymized placeholder data instead.
+:::
 
 ### Contexts
 
