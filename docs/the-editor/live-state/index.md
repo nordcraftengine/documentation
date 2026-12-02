@@ -7,6 +7,8 @@ description: Inspect live values for attributes, variables, APIs, contexts, URL 
 
 The **Live state** panel displays real-time runtime values for the open page or component while you test it in Interactive mode. As you click buttons, fill out forms, trigger workflows, or fetch APIs on the canvas, every value in the panel updates live so you can verify behavior and debug logic without leaving the editor.
 
+![The Nordcraft editor in Interactive mode with the Live state panel open on the right, showing live runtime values and the Event log.|16/9](live-state.webp 'Live state'){https://editor.nordcraft.com/projects/docs_examples/branches/main/components/card?mode=test&canvas-width=800&canvas-height=800}
+
 ## Opening the live state panel
 
 The Live state panel appears on the right side of the editor whenever you enter Interactive mode (test mode):
