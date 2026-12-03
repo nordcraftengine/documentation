@@ -70,6 +70,10 @@
         "path": "data-panel"
       },
       {
+        "label": "Live state",
+        "path": "live-state"
+      },
+      {
         "label": "Element panel",
         "path": "element-panel"
       },

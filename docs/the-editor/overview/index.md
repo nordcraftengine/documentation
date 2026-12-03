@@ -21,6 +21,7 @@ The editor workspace consists of four main areas:
 4. **Right panel**: Context-sensitive inspector that displays:
    - [Data panel](/the-editor/data-panel): Variables, formulas, APIs, and workflows
    - [Element panel](/the-editor/element-panel): CSS styles, attributes, and event handlers for selected elements
+   - [Live state](/the-editor/live-state): Read-only runtime values and component events when testing in Interactive mode
    - [AI Assistant](/ai-assistant): AI chat panel with prompt history and generation controls
 
 ## The three editor modes
@@ -45,6 +46,7 @@ The right panel displays different content based on your selection:
 
 - [Data panel](/the-editor/data-panel): Displayed by default when no element is selected
 - [Element panel](/the-editor/element-panel): Appears when an element or component is selected, with tabs for styling, attributes and events
+- [Live state](/the-editor/live-state): Replaces the editing panels when in Interactive mode to show live runtime values and component events
 
 The AI assistant opens in a separate right panel, so you can continue to work whilst interacting with the AI assistant.
 
