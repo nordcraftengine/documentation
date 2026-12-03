@@ -42,6 +42,10 @@
         "path": "canvas-styles"
       },
       {
+        "label": "Scenarios",
+        "path": "scenarios"
+      },
+      {
         "label": "Bottom bar",
         "path": "bottom-bar"
       },
