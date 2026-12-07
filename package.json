@@ -11,11 +11,11 @@
     "prettier": "prettier --check './docs/**/*.md' 'proxy/**/*.ts' 'proxy/**/*.md'"
   },
   "devDependencies": {
-    "@eslint/js": "9.39.2",
-    "@eslint/markdown": "7.5.1",
-    "@typescript-eslint/eslint-plugin": "8.49.0",
-    "@typescript-eslint/parser": "8.49.0",
-    "eslint": "9.39.2",
+    "@eslint/js": "10.0.1",
+    "@eslint/markdown": "9.0.0",
+    "@typescript-eslint/eslint-plugin": "8.74.0",
+    "@typescript-eslint/parser": "8.74.0",
+    "eslint": "10.16.0",
     "eslint-plugin-inclusive-language": "2.2.1",
     "playwright": "1.64.1",
     "prettier": "3.10.1",
