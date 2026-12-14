@@ -1,0 +1,543 @@
+// Bun Snapshot v1, https://bun.sh/docs/test/snapshots
+
+exports[`parseRawContent parses markdown and custom extensions into expected token tree 1`] = `
+{
+  "content": [
+    {
+      "depth": 1,
+      "id": "welcome-to-nordcraft",
+      "title": {
+        "depth": 1,
+        "raw": "# Welcome to Nordcraft",
+        "text": "Welcome to Nordcraft",
+        "tokens": [
+          {
+            "escaped": false,
+            "raw": "Welcome to Nordcraft",
+            "text": "Welcome to Nordcraft",
+            "type": "text",
+          },
+        ],
+        "type": "heading",
+      },
+      "tokens": [
+        {
+          "raw": "Press [kbd]Cmd[kbd] + [kbd]K[kbd] to open the [command palette](/the-editor/command-palette) with **bold**, *italic*, and \`inlineCode\`.",
+          "text": "Press [kbd]Cmd[kbd] + [kbd]K[kbd] to open the [command palette](/the-editor/command-palette) with **bold**, *italic*, and \`inlineCode\`.",
+          "tokens": [
+            {
+              "escaped": false,
+              "raw": "Press ",
+              "text": "Press ",
+              "type": "text",
+            },
+            {
+              "raw": "[kbd]Cmd[kbd]",
+              "text": "Cmd",
+              "type": "kbd",
+            },
+            {
+              "escaped": false,
+              "raw": " + ",
+              "text": " + ",
+              "type": "text",
+            },
+            {
+              "raw": "[kbd]K[kbd]",
+              "text": "K",
+              "type": "kbd",
+            },
+            {
+              "escaped": false,
+              "raw": " to open the ",
+              "text": " to open the ",
+              "type": "text",
+            },
+            {
+              "href": "/the-editor/command-palette",
+              "raw": "[command palette](/the-editor/command-palette)",
+              "text": "command palette",
+              "title": null,
+              "tokens": [
+                {
+                  "escaped": false,
+                  "raw": "command palette",
+                  "text": "command palette",
+                  "type": "text",
+                },
+              ],
+              "type": "link",
+            },
+            {
+              "escaped": false,
+              "raw": " with ",
+              "text": " with ",
+              "type": "text",
+            },
+            {
+              "raw": "**bold**",
+              "text": "bold",
+              "tokens": [
+                {
+                  "escaped": false,
+                  "raw": "bold",
+                  "text": "bold",
+                  "type": "text",
+                },
+              ],
+              "type": "strong",
+            },
+            {
+              "escaped": false,
+              "raw": ", ",
+              "text": ", ",
+              "type": "text",
+            },
+            {
+              "raw": "*italic*",
+              "text": "italic",
+              "tokens": [
+                {
+                  "escaped": false,
+                  "raw": "italic",
+                  "text": "italic",
+                  "type": "text",
+                },
+              ],
+              "type": "em",
+            },
+            {
+              "escaped": false,
+              "raw": ", and ",
+              "text": ", and ",
+              "type": "text",
+            },
+            {
+              "raw": "\`inlineCode\`",
+              "text": "inlineCode",
+              "type": "codespan",
+            },
+            {
+              "escaped": false,
+              "raw": ".",
+              "text": ".",
+              "type": "text",
+            },
+          ],
+          "type": "paragraph",
+        },
+        {
+          "raw": 
+"
+
+"
+,
+          "type": "space",
+        },
+        {
+          "items": [
+            {
+              "loose": false,
+              "raw": 
+"- First item
+"
+,
+              "task": false,
+              "text": "First item",
+              "tokens": [
+                {
+                  "raw": "First item",
+                  "text": "First item",
+                  "tokens": [
+                    {
+                      "escaped": false,
+                      "raw": "First item",
+                      "text": "First item",
+                      "type": "text",
+                    },
+                  ],
+                  "type": "text",
+                },
+              ],
+              "type": "list_item",
+            },
+            {
+              "loose": false,
+              "raw": "- Second item",
+              "task": false,
+              "text": "Second item",
+              "tokens": [
+                {
+                  "raw": "Second item",
+                  "text": "Second item",
+                  "tokens": [
+                    {
+                      "escaped": false,
+                      "raw": "Second item",
+                      "text": "Second item",
+                      "type": "text",
+                    },
+                  ],
+                  "type": "text",
+                },
+              ],
+              "type": "list_item",
+            },
+          ],
+          "loose": false,
+          "ordered": false,
+          "raw": 
+"- First item
+- Second item"
+,
+          "start": "",
+          "type": "list",
+        },
+        {
+          "raw": 
+"
+
+"
+,
+          "type": "space",
+        },
+        {
+          "raw": "> Quoted note",
+          "text": "Quoted note",
+          "tokens": [
+            {
+              "raw": "Quoted note",
+              "text": "Quoted note",
+              "tokens": [
+                {
+                  "escaped": false,
+                  "raw": "Quoted note",
+                  "text": "Quoted note",
+                  "type": "text",
+                },
+              ],
+              "type": "paragraph",
+            },
+          ],
+          "type": "blockquote",
+        },
+        {
+          "raw": 
+"
+
+"
+,
+          "type": "space",
+        },
+        {
+          "lang": "ts",
+          "raw": 
+"\`\`\`ts
+const answer = 42
+\`\`\`"
+,
+          "text": "const answer = 42",
+          "type": "code",
+        },
+        {
+          "raw": 
+"
+
+"
+,
+          "type": "space",
+        },
+        {
+          "align": [
+            null,
+            null,
+          ],
+          "header": [
+            {
+              "align": null,
+              "header": true,
+              "text": "Key",
+              "tokens": [
+                {
+                  "escaped": false,
+                  "raw": "Key",
+                  "text": "Key",
+                  "type": "text",
+                },
+              ],
+            },
+            {
+              "align": null,
+              "header": true,
+              "text": "Value",
+              "tokens": [
+                {
+                  "escaped": false,
+                  "raw": "Value",
+                  "text": "Value",
+                  "type": "text",
+                },
+              ],
+            },
+          ],
+          "raw": 
+"| Key | Value |
+| --- | --- |
+| Foo | Bar |"
+,
+          "rows": [
+            [
+              {
+                "align": null,
+                "header": false,
+                "text": "Foo",
+                "tokens": [
+                  {
+                    "escaped": false,
+                    "raw": "Foo",
+                    "text": "Foo",
+                    "type": "text",
+                  },
+                ],
+              },
+              {
+                "align": null,
+                "header": false,
+                "text": "Bar",
+                "tokens": [
+                  {
+                    "escaped": false,
+                    "raw": "Bar",
+                    "text": "Bar",
+                    "type": "text",
+                  },
+                ],
+              },
+            ],
+          ],
+          "type": "table",
+        },
+      ],
+      "type": "section",
+    },
+    {
+      "depth": 2,
+      "id": "custom-extensions",
+      "title": {
+        "depth": 2,
+        "raw": "## Custom extensions",
+        "text": "Custom extensions",
+        "tokens": [
+          {
+            "escaped": false,
+            "raw": "Custom extensions",
+            "text": "Custom extensions",
+            "type": "text",
+          },
+        ],
+        "type": "heading",
+      },
+      "tokens": [
+        {
+          "calloutType": "tip",
+          "content": "Use **callouts** to highlight helpful info.",
+          "raw": 
+"::: tip
+Use **callouts** to highlight helpful info.
+:::"
+,
+          "tokens": [
+            {
+              "raw": "Use **callouts** to highlight helpful info.",
+              "text": "Use **callouts** to highlight helpful info.",
+              "tokens": [
+                {
+                  "escaped": false,
+                  "raw": "Use ",
+                  "text": "Use ",
+                  "type": "text",
+                },
+                {
+                  "raw": "**callouts**",
+                  "text": "callouts",
+                  "tokens": [
+                    {
+                      "escaped": false,
+                      "raw": "callouts",
+                      "text": "callouts",
+                      "type": "text",
+                    },
+                  ],
+                  "type": "strong",
+                },
+                {
+                  "escaped": false,
+                  "raw": " to highlight helpful info.",
+                  "text": " to highlight helpful info.",
+                  "type": "text",
+                },
+              ],
+              "type": "paragraph",
+            },
+          ],
+          "type": "callout",
+        },
+        {
+          "raw": 
+"
+
+"
+,
+          "type": "space",
+        },
+        {
+          "raw": "![Hero image|16/9](hero.webp 'Hero title'){https://editor.nordcraft.com/example}",
+          "text": "![Hero image|16/9](hero.webp 'Hero title'){https://editor.nordcraft.com/example}",
+          "tokens": [
+            {
+              "aspectRatio": "16/9",
+              "href": "hero.webp",
+              "linkUrl": "https://editor.nordcraft.com/example",
+              "raw": "![Hero image|16/9](hero.webp 'Hero title'){https://editor.nordcraft.com/example}",
+              "text": "Hero image",
+              "title": "Hero title",
+              "type": "image",
+            },
+          ],
+          "type": "paragraph",
+        },
+        {
+          "raw": 
+"
+
+"
+,
+          "type": "space",
+        },
+        {
+          "raw": 
+"@@@ image-static
+![Static image|4/3](static.webp 'Static title')
+@@@"
+,
+          "text": 
+"@@@ image-static
+![Static image|4/3](static.webp 'Static title')
+@@@"
+,
+          "tokens": [
+            {
+              "aspectRatio": "4/3",
+              "href": "static.webp",
+              "linkUrl": null,
+              "raw": 
+"@@@ image-static
+![Static image|4/3](static.webp 'Static title')
+@@@"
+,
+              "text": "Static image",
+              "title": "Static title",
+              "type": "image-static",
+            },
+          ],
+          "type": "paragraph",
+        },
+        {
+          "raw": 
+"
+
+"
+,
+          "type": "space",
+        },
+        {
+          "componentUrl": "https://example.nordcraft.com/demo",
+          "content": "Interactive example description.",
+          "editorUrl": "https://editor.nordcraft.com/demo",
+          "height": "300px",
+          "raw": 
+"@@@ example
+componentUrl: https://example.nordcraft.com/demo
+editorUrl: https://editor.nordcraft.com/demo
+height: 300px
+
+Interactive example description.
+@@@"
+,
+          "tokens": [
+            {
+              "raw": "Interactive example description.",
+              "text": "Interactive example description.",
+              "tokens": [
+                {
+                  "escaped": false,
+                  "raw": "Interactive example description.",
+                  "text": "Interactive example description.",
+                  "type": "text",
+                },
+              ],
+              "type": "paragraph",
+            },
+          ],
+          "type": "example",
+        },
+        {
+          "raw": 
+"
+
+"
+,
+          "type": "space",
+        },
+        {
+          "raw": 
+"@@@ youtube
+videoId: abc123_XYZ
+title: Demo video
+start: 10
+@@@"
+,
+          "start": 10,
+          "title": "Demo video",
+          "type": "youtube",
+          "videoId": "abc123_XYZ",
+        },
+        {
+          "raw": 
+"
+
+"
+,
+          "type": "space",
+        },
+        {
+          "description": "A starter template",
+          "imageAltText": "Starter preview",
+          "imageUrl": "starter.webp",
+          "linkUrl": "https://nordcraft.com/starter",
+          "raw": 
+"@@@ project-example
+title: Starter project
+description: A starter template
+linkUrl: https://nordcraft.com/starter
+imageUrl: starter.webp
+imageAltText: Starter preview
+@@@"
+,
+          "title": "Starter project",
+          "type": "project-example",
+        },
+      ],
+      "type": "section",
+    },
+  ],
+  "meta": {
+    "folder": "guides/sample/",
+    "title": "Nordcraft sample",
+  },
+  "seo": {
+    "description": "Testing marked token output",
+    "title": "Sample page",
+  },
+}
+`;
