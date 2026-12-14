@@ -66,32 +66,46 @@ export const parseRawContent = ({
   return { seo, meta, content: getTokensAsSections(tokens as Token[], 1) }
 }
 
+// Marked v18 stopped consuming trailing blank lines inside these block tokens,
+// emitting separate `space` tokens instead. The docs frontend already applies
+// CSS margins for these blocks and renders every `space` token as a 1rem gap.
+const TOKENS_WITHOUT_TRAILING_SPACE = new Set(['heading', 'table', 'hr', 'def'])
+
 const getProcessedTokens = (tokens: any[]) => {
-  return tokens.map((token) => {
-    const processedToken = { ...token } as any
+  return tokens
+    .filter(
+      (token, index) =>
+        !(
+          token.type === 'space' &&
+          index > 0 &&
+          TOKENS_WITHOUT_TRAILING_SPACE.has(tokens[index - 1]?.type)
+        ),
+    )
+    .map((token) => {
+      const processedToken = { ...token } as any
 
-    if (token.type === 'image' && token.text?.includes('|')) {
-      const parts = token.text.split('|')
-      processedToken.text = parts[0]
-      processedToken.aspectRatio = parts[1]
-    }
-
-    if (token.type === 'image' || token.type === 'image-static') {
-      const firstSpaceIndex = token.href.indexOf(' ')
-      if (firstSpaceIndex !== -1) {
-        processedToken.href = token.href.substring(0, firstSpaceIndex)
-        processedToken.title = token.href
-          .substring(firstSpaceIndex + 1)
-          .replaceAll("'", '')
+      if (token.type === 'image' && token.text?.includes('|')) {
+        const parts = token.text.split('|')
+        processedToken.text = parts[0]
+        processedToken.aspectRatio = parts[1]
       }
-    }
 
-    if (token.tokens) {
-      processedToken.tokens = getProcessedTokens(token.tokens)
-    }
+      if (token.type === 'image' || token.type === 'image-static') {
+        const firstSpaceIndex = token.href.indexOf(' ')
+        if (firstSpaceIndex !== -1) {
+          processedToken.href = token.href.substring(0, firstSpaceIndex)
+          processedToken.title = token.href
+            .substring(firstSpaceIndex + 1)
+            .replaceAll("'", '')
+        }
+      }
 
-    return processedToken
-  })
+      if (token.tokens) {
+        processedToken.tokens = getProcessedTokens(token.tokens)
+      }
+
+      return processedToken
+    })
 }
 
 const getTokensAsSections = (
