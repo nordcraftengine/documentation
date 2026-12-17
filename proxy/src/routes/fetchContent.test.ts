@@ -109,6 +109,34 @@ This is remote content.`
     expect(body.meta.title).toBe('Test Item')
   })
 
+  test('should return 404 without logging when page is not found in menu', async () => {
+    const consoleSpy = spyOn(console, 'log').mockImplementation(() => {})
+    jsonLoaderSpy = spyOn(jsonLoader, 'loadJsonFile').mockResolvedValue([
+      {
+        id: 'test-item',
+        name: 'Test Item',
+        path: '01-test/index.md',
+        localPath: './docs/01-test/index.md',
+        contributorsPath: './contributors/01-test/index.json',
+        type: 'file',
+      },
+    ])
+
+    const response = await fetchContent({
+      params: {
+        owner: 'nordcraftengine',
+        repository: 'documentation',
+        branch: 'main',
+        path: 'non-existent-page',
+      },
+      ctx: {} as Context<{ Bindings: Env }>,
+    })
+
+    expect(response.status).toBe(404)
+    expect(consoleSpy).not.toHaveBeenCalled()
+    consoleSpy.mockRestore()
+  })
+
   test('should return 500 when remote fetch fails', async () => {
     const consoleSpy = spyOn(console, 'log').mockImplementation(() => {})
 
