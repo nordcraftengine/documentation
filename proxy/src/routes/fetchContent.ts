@@ -28,7 +28,7 @@ export const fetchContent = async ({
     }
     const githubUrl = getPageUrl({ path, menuItems })
     if (!githubUrl) {
-      throw new Error('Could not find github url.')
+      return errorResponse('Page not found', { status: 404 })
     }
 
     const { path: pagePath, title: pageTitle } = githubUrl

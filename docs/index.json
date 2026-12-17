@@ -6,7 +6,7 @@
   { "path": "mcp-server", "label": "MCP server" },
   { "path": "core-concepts", "label": "Core concepts" },
   { "path": "use-cases", "label": "Use cases" },
-  { "path": "app-examples", "label": "Website examples" },
+  { "path": "website-examples", "label": "Website examples" },
   {
     "path": "get-started",
     "label": "Get started",
