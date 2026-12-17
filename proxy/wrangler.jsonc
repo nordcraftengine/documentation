@@ -10,6 +10,14 @@
   "compatibility_date": "2026-11-09",
   "observability": {
     "enabled": true,
+    "traces": {
+      "enabled": true,
+      "destinations": ["honeycomb-traces"],
+      "persist": true,
+    },
+    "logs": {
+      "enabled": true,
+    },
   },
   "cache": {
     "enabled": true,
