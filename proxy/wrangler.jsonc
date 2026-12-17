@@ -24,7 +24,7 @@
     },
     "logs": {
       "enabled": true,
-      "destinations": ["honeycomb-traces"],
+      "destinations": ["honeycomb-logs"],
       "persist": true,
     },
   },
