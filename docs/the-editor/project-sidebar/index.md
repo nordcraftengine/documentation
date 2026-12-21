@@ -36,6 +36,10 @@ Clicking any file category button (such as **Pages**, **Components**, or **Actio
 - **Create new items**: Click the [kbd]+[kbd] button at the top of the list to create a new page, component, service, formula, or action.
 - **Context menu**: Right-click any item in the list to access file actions such as rename, duplicate, copy, or delete.
 
+::: tip
+When you copy a page, component, formula or action, Nordcraft also copies the components, formulas, actions and services it uses, so you can paste it into another project or branch. Learn more about [copy and paste](/the-editor/copy-and-paste).
+:::
+
 ## Project settings
 
 Click the [kbd]Config[kbd] button in the left sidebar to configure the following settings for your project:

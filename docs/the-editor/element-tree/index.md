@@ -37,6 +37,10 @@ Right-clicking an element opens a context menu with several actions.
 5. [Repeat](/formulas/repeat-formula): Set a formula to create multiple instances of an element or component from an array
 6. **Standard operations**: Duplicate, cut, copy, paste and delete
 
+::: tip
+When you copy an element, Nordcraft also copies the variables, formulas, components and other items it uses, so you can paste it into another page, component or project. Learn more about [copy and paste](/the-editor/copy-and-paste).
+:::
+
 ## Add a new element
 
 Add a new element in one of three ways:
