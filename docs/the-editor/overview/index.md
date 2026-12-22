@@ -17,7 +17,7 @@ The editor workspace consists of four main areas:
 2. [Bottom bar](/the-editor/bottom-bar): The command dock featuring the mode switcher (Play, Design, Ship) and mode-specific tools (such as AI annotation, transform, frames, and publishing controls).
 3. **Left panel**: Context-sensitive panel and activity bar:
    - [Element tree](/the-editor/element-tree): The HTML hierarchy of your page or component
-   - [Sidebar categories](/the-editor/project-sidebar): Direct buttons for Pages & Routes, Components, Services, Media, Formulas, Actions, Themes, Fonts, Config, Packages, Issues, and History
+   - [Sidebar categories](/the-editor/project-sidebar): Direct buttons for Pages & Routes, Components, Media, Formulas, Actions, Themes, Fonts, Config, Packages, Issues, and History
 4. **Right panel**: Context-sensitive inspector that displays:
    - [Data panel](/the-editor/data-panel): Variables, formulas, APIs, and workflows
    - [Element panel](/the-editor/element-panel): CSS styles, attributes, and event handlers for selected elements
@@ -36,7 +36,7 @@ The Nordcraft editor is built around three core modes available in the [bottom b
 
 Click the Nordcraft logo in the top left corner to navigate back to project details, organization members, projects or the dashboard.
 
-The HTML [element tree](/the-editor/element-tree) appears by default in the left panel when editing a component. Use the dedicated buttons on the left toolbar to switch between individual file categories (such as [Pages](/pages/overview), [Components](/components/overview), [Actions](/actions/overview), [Formulas](/formulas/project-formulas), and [Services](/connecting-data/services)), as well as [Packages](/the-editor/packages) and the [Issues panel](/the-editor/issues-panel).
+The HTML [element tree](/the-editor/element-tree) appears by default in the left panel when editing a component. Use the dedicated buttons on the left toolbar to switch between individual file categories (such as [Pages](/pages/overview), [Components](/components/overview), [Actions](/actions/overview), and [Formulas](/formulas/project-formulas)), as well as [Packages](/the-editor/packages) and the [Issues panel](/the-editor/issues-panel).
 
 Click on the background of the editor or press [kbd]Escape[kbd] to return to the element tree view from any open drawer.
 

@@ -93,7 +93,7 @@ You can connect any external data source by connecting an [API](/connecting-data
 - Handle [authentication](/connecting-data/authentication) securely
 - Transform and use [response data](/connecting-data/call-an-api#accessing-api-data) anywhere on your websites
 - Set up real-time data transfer with [streaming connections](/connecting-data/streaming)
-- Connect to specialized back-end providers through [services](/connecting-data/services)
+- Let the AI Assistant help set up APIs by adding [connectors](/connectors) for your back-end providers
 
 :::tip
 Ready to start building? Head to the [Get started](/get-started/overview) section to learn how to create your first project.

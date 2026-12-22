@@ -26,7 +26,7 @@ When opened with [kbd]Cmd/Ctrl[kbd] + [kbd]K[kbd], the command palette displays 
 - **Pages**: Top-level application pages and routes
 - **Formulas**: Project-wide custom formulas
 - **Actions**: Global custom JavaScript action files
-- **Services**: API integrations and external services
+- **Services**: Existing [services](/connecting-data/services) (deprecated)
 - **Routes**: Configured application routes and redirects
 - **Fonts**: Installed web fonts
 
@@ -44,7 +44,6 @@ You can create new files instantly without navigating through the project sideba
 - **Create page**: Open the new page dialog
 - **Create formula**: Create a new project formula
 - **Create action**: Create a new custom JavaScript action
-- **Create service**: Connect a new API or backend service
 - **Add font**: Open the Google Font picker to install new fonts
 
 ### Managing the active file

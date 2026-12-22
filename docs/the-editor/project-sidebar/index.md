@@ -1,6 +1,6 @@
 ---
 title: Project sidebar
-description: Use the project sidebar to access pages, components, APIs, project formulas, services, actions, media, themes and project-wide configuration settings.
+description: Use the project sidebar to access pages, components, APIs, project formulas, actions, media, themes and project-wide configuration settings.
 ---
 
 # Project sidebar
@@ -13,7 +13,7 @@ The left sidebar provides direct access to all of the following:
 
 - **Pages**: View, search, and create application [pages](/pages/overview) and routes (including redirects and proxies)
 - **Components**: Access and manage all reusable [components](/components/overview) in your project
-- **Services**: Configure API connections to external [services](/connecting-data/services)
+- **Services**: Manage existing [services](/connecting-data/services). Services are deprecated, so this button is only visible if your project already has one
 - **Media**: Browse and upload image files in your [media](/media/overview) library
 - **Formulas**: Create and manage project-wide [formulas](/formulas/project-formulas)
 - **Actions**: Write and edit custom JavaScript [actions](/actions/overview)
@@ -33,7 +33,7 @@ You can also open files and run actions without using the sidebar by opening the
 Clicking any file category button (such as **Pages**, **Components**, or **Actions**) opens a dedicated drawer:
 
 - **Search**: Filter items in the active list using the search input at the top of the panel.
-- **Create new items**: Click the [kbd]+[kbd] button at the top of the list to create a new page, component, service, formula, or action.
+- **Create new items**: Click the [kbd]+[kbd] button at the top of the list to create a new page, component, formula, or action.
 - **Context menu**: Right-click any item in the list to access file actions such as rename, duplicate, copy, or delete.
 
 ## Project settings
