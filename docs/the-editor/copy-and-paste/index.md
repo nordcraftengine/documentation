@@ -10,8 +10,8 @@ You can copy and paste pages, components, elements, formulas, workflows and APIs
 ## What you can copy
 
 - **Pages, components, project formulas and custom actions**: Right-click an item in the [project sidebar](/the-editor/project-sidebar) and select **Copy**. You can also press [kbd]Cmd/Ctrl[kbd] + [kbd]C[kbd] with no element selected to copy the page or component that is open
-- **Elements**: Select an element in the [element tree](/the-editor/element-tree) or on the canvas and press [kbd]Cmd/Ctrl[kbd] + [kbd]C[kbd], or use the context menu. The element is copied together with all elements inside it
-- **Formulas, workflows and APIs**: Use the context menu of a formula, workflow or API in the [data panel](/the-editor/data-panel) to copy it
+- **Elements**: Select an element in the [element tree](/the-editor/element-tree) or on the canvas and press [kbd]Cmd/Ctrl[kbd] + [kbd]C[kbd] (or [kbd]Cmd/Ctrl[kbd] + [kbd]X[kbd] to cut), or use **Copy** or **Cut** in the context menu. The element is copied together with all elements inside it
+- **Formulas, workflows and APIs**: Right-click a formula, workflow or API in the [data panel](/the-editor/data-panel) and select **Copy**
 
 To paste, go to the project, branch, page or component you want to paste into and press [kbd]Cmd/Ctrl[kbd] + [kbd]V[kbd].
 
@@ -38,6 +38,8 @@ When you copy elements, formulas, workflows or APIs, Nordcraft also collects:
 
 For example, when you copy a workflow that sets a variable and calls another workflow, the variable and the other workflow are copied with it.
 
+When you paste into a page, attributes, events and context subscriptions are not added, since pages don't have them. References to them in the pasted items stay broken.
+
 ::: info
 Items from installed [packages](/packages/overview) are not copied. Install the same package in the project you paste into.
 :::
@@ -52,8 +54,8 @@ The dialog shows how many dependencies will be added and lists them, grouped und
 
 Use the **Paste** dropdown to choose what to paste:
 
-- **With dependencies**: The first option, for example _The component and the formulas and actions it uses_, pastes the items together with the listed items
-- **Without dependencies**: The second option, for example _Only the component_, pastes only the items you copied
+- **The first option**, for example _The component and the formulas and actions it uses_, pastes the items together with the listed items
+- **The second option**, for example _Only the component_, pastes only the items you copied
 
 Click [kbd]Paste[kbd] to paste, or click [kbd]Cancel[kbd] to stop. Closing the dialog also cancels the paste.
 
@@ -76,7 +78,11 @@ The new name gets a prefix:
 
 Unlike dependencies, the items you copied are always pasted. When their name is already taken, they get the same prefix.
 
-Attributes, events and context subscriptions are never renamed:
+::: warning
+A pasted page keeps its route, even when it's renamed. If another page already uses that route, change the route of the pasted page.
+:::
+
+When you paste into a component, attributes, events and context subscriptions are never renamed:
 
 - **Attributes and events** are matched by name. When the component already has an attribute or event with that name, it is kept as it is. Otherwise, it is added
 - **Context subscriptions** are added, or merged with the existing subscription to the same provider
