@@ -23,10 +23,6 @@ Next to the [kbd]Data[kbd] tab, the [kbd]Canvas style[kbd] tab lets you set the 
 To inspect real-time values for attributes, variables, APIs, contexts, URL parameters, and triggered component events while testing, switch to Interactive mode ([kbd]Cmd/Ctrl[kbd] + [kbd]I[kbd]) to open the [Live state](/the-editor/live-state) panel.
 :::
 
-::: tip
-You can copy formulas, workflows and APIs from the data panel and paste them into another page or component. Nordcraft also copies the variables, formulas, workflows and other items they use. Learn more about [copy and paste](/the-editor/copy-and-paste).
-:::
-
 ## Structure
 
 The data panel is split into several sections tailored to specific functionality.
@@ -77,3 +73,7 @@ Control what happens at specific moments in your component or page lifecycle:
 ### Dependents
 
 View all components that rely on the current component to track usage throughout your project.
+
+## Copying items
+
+You can copy formulas, workflows and APIs from the data panel and paste them into another page or component. Nordcraft also copies the variables, formulas, workflows and other items they use. See [copy and paste](/the-editor/copy-and-paste) for details.

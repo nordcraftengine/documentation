@@ -5,7 +5,7 @@ description: Copy pages, components, elements, formulas, workflows and APIs betw
 
 # Copy and paste
 
-You can copy and paste pages, components, elements, formulas, workflows and APIs within a project, and between projects and branches. When you copy something, Nordcraft also copies the items it depends on, such as the components it uses or the variables its formulas read. When you paste into a place where some of those items are missing, Nordcraft asks whether to paste them too.
+You can copy and paste pages, components, elements, formulas, workflows and APIs within a project, and between projects and branches. When you copy something, Nordcraft also copies the items it depends on, such as the components it uses or the variables its formulas read. When you paste into a place where some of those items are missing or differ from the existing ones, Nordcraft asks whether to paste them too.
 
 ## What you can copy
 
@@ -17,9 +17,9 @@ To paste, go to the project, branch, page or component you want to paste into an
 
 ## Dependencies
 
-Dependencies are the items that what you copy needs to work. Nordcraft collects two kinds of dependencies.
+Dependencies are the items that the copied content needs to work. Nordcraft collects two kinds of dependencies.
 
-**Project items**:
+### Project items
 
 - Components used by the copied items, including components that provide [contexts](/contexts/overview) they subscribe to
 - [Project formulas](/formulas/project-formulas)
@@ -28,7 +28,9 @@ Dependencies are the items that what you copy needs to work. Nordcraft collects 
 
 Nordcraft follows dependencies all the way down. For example, when you copy a component that uses a `Button` component, and `Button` uses a project formula, the formula is included too.
 
-**Component and page items**, when you copy elements, formulas, workflows or APIs:
+### Component and page items
+
+When you copy elements, formulas, workflows or APIs, Nordcraft also collects:
 
 - Variables, formulas, workflows and APIs
 - Attributes and events
@@ -42,9 +44,11 @@ Items from installed [packages](/packages/overview) are not copied. Install the 
 
 ## Paste dialog
 
-When everything the pasted items use already exists in the place you paste into, Nordcraft pastes them straight away. When some items are missing, the **Paste** dialog opens.
+When everything the pasted items use already exists with the same content where you paste, Nordcraft pastes them right away. When some items are missing or have different content, the **Paste** dialog opens.
 
-The dialog tells you how many items the pasted content uses that are not in the project, component or page you paste into. It lists these items, grouped under **Project** and **This component** or **This page**, with the type and name of each item.
+![The Paste dialog open in the Nordcraft editor, showing the Paste dropdown, a Project section listing a missing component and a conflicting component added as Copy of card-image, and Cancel and Paste buttons.|16/9](copy-paste-dialog.webp 'Paste dialog')
+
+The dialog shows how many dependencies will be added and lists them, grouped under **Project** and **This component** or **This page**, with the type and name of each item.
 
 Use the **Paste** dropdown to choose what to paste:
 
@@ -67,10 +71,10 @@ Nordcraft compares each dependency with the items that already exist where you p
 
 The new name gets a prefix:
 
-- `Copy of ` for components, services, and the variables, formulas, workflows and APIs of a component or page, for example `Copy of Button`
+- `Copy of ` for pages, components, services, and the variables, formulas, workflows and APIs of a component or page, for example `Copy of Button`
 - `copy_of_` for project formulas and custom actions, for example `copy_of_slugify`
 
-The items you copied are always pasted. When their name is already taken, they get the same prefix.
+Unlike dependencies, the items you copied are always pasted. When their name is already taken, they get the same prefix.
 
 Attributes, events and context subscriptions are never renamed:
 
@@ -78,5 +82,5 @@ Attributes, events and context subscriptions are never renamed:
 - **Context subscriptions** are added, or merged with the existing subscription to the same provider
 
 ::: info
-An identical item that uses a renamed item is pasted as a copy too, so it can use the renamed item without changing the existing one.
+An identical item that uses a renamed item is pasted as a copy too, so it can use the renamed item without changing the existing one. For example, if an identical `Card` component uses a `Button` that is added as `Copy of Button`, `Card` is also added as `Copy of Card`.
 :::

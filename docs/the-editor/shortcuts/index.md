@@ -61,9 +61,9 @@ When in Design mode, use these tools to inspect and refine every detail of your 
 
 ## Element editing shortcuts
 
-- [kbd]Cmd/Ctrl[kbd] + [kbd]C[kbd] - Copy selected element or component
+- [kbd]Cmd/Ctrl[kbd] + [kbd]C[kbd] - Copy selected element or component (or the open page or component when nothing is selected)
 - [kbd]Cmd/Ctrl[kbd] + [kbd]X[kbd] - Cut selected element or component
-- [kbd]Cmd/Ctrl[kbd] + [kbd]V[kbd] - Paste element or component
+- [kbd]Cmd/Ctrl[kbd] + [kbd]V[kbd] - Paste element or component (see [copy and paste](/the-editor/copy-and-paste))
 - [kbd]Option/Alt[kbd] + [kbd]↑[kbd] / [kbd]↓[kbd] - Move selected element up or down
 - [kbd]Option/Alt[kbd] + [kbd]Shift[kbd] + [kbd]↑[kbd] / [kbd]↓[kbd] - Duplicate selected element
 - [kbd]Cmd/Ctrl[kbd] + [kbd]Z[kbd] - Undo last action
