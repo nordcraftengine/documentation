@@ -82,6 +82,10 @@
         "path": "element-panel"
       },
       {
+        "label": "Copy and paste",
+        "path": "copy-and-paste"
+      },
+      {
         "label": "Shortcuts",
         "path": "shortcuts"
       }

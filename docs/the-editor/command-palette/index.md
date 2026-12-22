@@ -53,7 +53,7 @@ When you have a file open in the editor, the command palette provides contextual
 
 - **Rename**: Rename the current component, page, formula, action, or service
 - **Duplicate**: Duplicate the current component, page, or route
-- **Copy**: Copy the file definition to your clipboard as JSON
+- **Copy**: Copy the open file together with its dependencies (see [copy and paste](/the-editor/copy-and-paste))
 - **Delete**: Safely delete the open file (checks for component or service references before confirming)
 
 ## Keyboard navigation

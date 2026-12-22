@@ -73,3 +73,7 @@ Control what happens at specific moments in your component or page lifecycle:
 ### Dependents
 
 View all components that rely on the current component to track usage throughout your project.
+
+## Copying items
+
+You can copy formulas, workflows and APIs from the data panel and paste them into another page or component. Nordcraft also copies the variables, formulas, workflows and other items they use. See [copy and paste](/the-editor/copy-and-paste) for details.
