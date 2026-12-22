@@ -20,7 +20,7 @@ title: Connect to any API
 
 ## Connect a new API
 
-![The attributes panel is visible to the right of the editor. One API is in the API section list, named Weather API. The add new API dialog is visible, indicating the plus button next to APIs has been clicked. The connect new API dialog shows options for pasting a new API URL, connecting a new service, or choosing from one of the API templates, including a REST API, GraphQL and file upload template. The dialog also shows the option for adding two demo APIs, the weather API and the Owen Wilson wow API. The image is annotated according to the list items below.|16/9](set-up-an-api.webp 'Connect a new API')
+![The attributes panel is visible to the right of the editor. One API is in the API section list, named Weather API. The add new API dialog is visible, indicating the plus button next to APIs has been clicked. The connect new API dialog shows options for pasting a new API URL, using an existing service, or choosing from one of the API templates, including a REST API, GraphQL and file upload template. The dialog also shows the option for adding two demo APIs, the weather API and the Owen Wilson wow API. The image is annotated according to the list items below.|16/9](set-up-an-api.webp 'Connect a new API')
 
 To create a new API connection in Nordcraft:
 
@@ -28,11 +28,15 @@ To create a new API connection in Nordcraft:
 2. With no element selected, find the **APIs** section of the [data panel](/the-editor/data-panel) and click the [kbd]+[kbd] button
 3. You will see the **Connect new API** panel with several options:
    **(A)** Enter a URL directly to create a custom API
-   **(B)** Choose from connected services to access predefined endpoints (see [Services](/connecting-data/services))
+   **(B)** Choose from the services in your project. [Services are deprecated](/connecting-data/services), so this section is only visible if your project already has one
    **(C)** Select from available templates to set up common APIs
    **(D)** Choose a Demo API
 
 For beginners, Nordcraft comes with a collection of **Demo APIs** so you can explore the API panel and practise using API data in elements, components and the formula editor.
+
+::: tip
+The AI Assistant can set up APIs for you. Add a [connector](/connectors) for your back end to give it access to your schema and endpoints.
+:::
 
 ## Configure API requests
 

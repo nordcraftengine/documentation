@@ -1,141 +1,63 @@
 ---
-title: Services
-description: Connect to back-end providers like Supabase, Xano or OpenAPI-compliant services to automatically configure API endpoints in your Nordcraft project.
+title: Services (deprecated)
+description: Services are deprecated in Nordcraft. Learn how to manage existing services, move your APIs off them, and connect back ends with connectors and APIs instead.
 ---
 
-# Services
-
-Services in Nordcraft simplify working with APIs by automatically retrieving endpoint details from back-end providers. When you create a service connection, Nordcraft pre-fills the necessary information for new APIs, reducing setup time and minimizing configuration errors.
-
-Nordcraft supports connections to a variety of back-end services:
-
-- **Contentful**: Content management system (GraphQL)
-- **DatoCMS**: Content management system (GraphQL)
-- **Supabase**: Open-source Postgres database with authentication and real-time capabilities
-- **Umbraco**: Content management system (GraphQL)
-- **Xano**: No-code database and API builder
-- **OpenAPI**: Any service using the [OpenAPI Specification](https://swagger.io/resources/open-api) (v2 and v3)
-
-## Add a service
-
-You can add services in Nordcraft in two ways.
-
-### From the API creation flow
-
-![The add new API dialog is open. In the services section, the connect now button is highlighted. To the left of this, another part of the Nordcraft editor has been spliced onto the image, showing six available pre-configured services available to add: Supabase, Xano and OpenAPI.|16/9](add-a-service-from-api-panel.webp 'Add a service from API panel')
-
-1. When creating a new API, click the [kbd]Connect new[kbd] button
-2. Select the service you want to connect to from the available options
-
-### From the command palette (recommended)
-
-1. Press [kbd]Cmd/Ctrl[kbd] + [kbd]Shift[kbd] + [kbd]K[kbd] to open the [command palette](/the-editor/command-palette) in action mode
-2. Select **Create service** (or type "Create service" and press [kbd]↵[kbd])
-3. Select your desired service from the available options
-
-### From the sidebar
-
-![The services drawer is open on the left. Clicking the plus button opens a dialog listing pre-configured services to add: Supabase, Xano and OpenAPI.|16/9](add-a-service-from-project-sidebar.webp 'Add a service from sidebar')
-
-1. Click the [kbd]Services[kbd] button in the left sidebar to open the list of services
-2. Click the [kbd]+[kbd] button to add a new service
-3. Select your desired service
-
-## Configure specific services
-
-### Supabase
-
-![The Supabase service dialog is open. The name of the service is Supabase and this is directly editable. In the setup section there below there are two input fields to paste a project URL and anon public key. These values can also be defined via formulas indicated by the fx buttons to the right of each input. Below the input fields there is a status message on current connectivity, with a check connection button that is currently disabled. At the bottom of the dialog there are two options indicated by icons to either delete the service or confirm the connection credentials.|16/9](configure-supabase-service.webp 'Configure Supabase service')
-
-To connect to Supabase:
-
-1. Enter a name for the service (defaults to "Supabase")
-2. Press "Connect Supabase" to authenticate with Supabase
-3. After returning to the Nordcraft editor, pick the project you want to connect to from the list of available Supabase projects
-
-By default, Supabase doesn't expose its OpenAPI documentation. Therefore, it's necessary to authenticate through Nordcraft's Supabase OAuth App. This will store a cookie in your browser, allowing Nordcraft to access the OpenAPI documentation for your Supabase project.
-
-If you want to use GraphQl with Supabase, you must [enable the GraphQL extension](https://supabase.com/docs/guides/database/extensions/pg_graphql#enable-the-extension) and [allow introspection queries](https://github.com/orgs/supabase/discussions/46320).
-
-:::tip
-To get up and running quickly with Supabase, including auth, realtime, and file uploads, install the [Supabase Connect](https://supabase_connect.nordcraft.site/) package in your project, or create a new website using the [Nordbase](https://nordbase.nordcraft.site) template, which is a pre-configured template that demonstrates all functionality of the Supabase Connect package.
-:::
-
-![The create a new project screen in Nordcraft, highlighting the Nordbase template, which is third in the basic list at the top of the template lists.|16/9](nordbase-template.webp 'Nordbase template')
-
-### Xano
-
-![The Xano service dialog is open. The name of the service is Xano and this is directly editable. In the setup section there below there is one input field to paste a Xano base URL. Thus values can also be defined via a formula indicated by the fx button to the right of the input. Below the input field there is a status message on current connectivity, with a check connection button that is currently disabled. At the bottom of the dialog there are two options indicated by icons to either delete the service or confirm the connection credentials.|16/9](configure-xano-service.webp 'Configure Xano service')
-
-To connect to Xano:
-
-1. Enter a name for the service (defaults to "Xano")
-2. Provide the **Base URL** for your Xano API
-
-The Base URL can be found in your Xano workspace:
-
-- Select **API** in the left menu
-- Choose the API group you want to use
-- Click the [kbd]Copy base URL[kbd] button in the top right corner
-
-After the Xano service is added, Nordcraft checks the connection to confirm it can reach the API documentation.
+# Services (deprecated)
 
 ::: warning
-Nordcraft currently only supports public Xano API documentation. If your API documentation is private, you will need to make it public.
+Services are deprecated and you can no longer create new ones. Existing services continue to work. For new integrations, use a [connector](/connectors) with the AI Assistant, or [set up the API yourself](/connecting-data/working-with-apis).
 :::
 
-To make your Xano API documentation public:
+Services store the connection details of a back-end provider, such as Supabase, Xano or any provider with an OpenAPI specification, and use them to pre-fill new APIs.
 
-1. Go to your Xano API group
-2. Click the [kbd]More options[kbd] button (three dots) in the top right
-3. Select **Settings**
-4. Change **Swagger (OpenAPI) Documentation** to **Public**
+If your project has no services, the editor does not show any service functionality. If your project already has a service, you can still use, edit and delete it.
 
-### Custom service (OpenAPI)
+## What to use instead
 
-![The OpenAPI service dialog is open. The name of the service is Custom and this is directly editable. In the setup section there below there are two input fields to paste a base URL and a docs URL. These values can also be defined via formulas indicated by the fx buttons to the right of each input. Below the input fields there is a status message on current connectivity, with a check connection button that is currently disabled. At the bottom of the dialog there are two options indicated by icons to either delete the service or confirm the connection credentials.|16/9](configure-custom-service.webp 'Configure custom service')
+You can connect to any back end without a service:
 
-For services not natively supported by Nordcraft, you can add a custom service using **OpenAPI** specification:
+- **With the AI Assistant**: Add a [connector](/connectors) for your back end, then ask the AI Assistant to set up the APIs you need. There are standard connectors for Contentful, DatoCMS, Supabase, Umbraco and Xano, and you can add a custom connector for any other MCP server.
+- **Manually**: [Create an API](/connecting-data/working-with-apis) and enter the URL, headers and body from your provider's documentation.
 
-1. Enter a name for the service (defaults to "Custom")
-2. Configure the following:
-   - **Base URL**: The root URL that will be applied to all paths in the service
-   - **Docs URL**: The URL to the OpenAPI JSON Specification file of the service
-
-Nordcraft performs a check after setup to confirm the API documentation is accessible.
-
-::: info
-Nordcraft currently supports [OpenAPI Specification](https://swagger.io/resources/open-api/) versions 2 and 3.
-:::
-
-## Use a service in an API
-
-Once your services are configured, the API creation process becomes simplified by providing pre-defined endpoints from your back end:
-
-1. When creating a new API, you will see your connected services
-2. Choose the endpoint from the available options of your selected service
-3. Nordcraft automatically pre-fills all request details: `path`, `headers`, `parameters`, `body`
-4. Adjust specific values as needed for your implementation
-
-This approach streamlines API creation by leveraging the schema information already defined in your back-end service.
+A connector gives the AI Assistant access to your back end while you build. Your website itself always fetches data through [APIs](/connecting-data/overview).
 
 ::: tip
-To reuse API and service configuration values throughout your project, click the [kbd]fx[kbd] button next to a field. This creates a [project formula](/formulas/project-formulas) that can be referenced anywhere else.
+Store values that several APIs share, such as a base URL or a publishable key, in [project formulas](/formulas/project-formulas). You can then change them in one place. Never store secret keys in a formula or an API.
 :::
 
-## Benefits of services
+For Supabase, you can also install the [Supabase Connect](https://supabase_connect.nordcraft.site/) package, which covers auth, realtime and file uploads. To start a new website with the package already set up, use the [Nordbase](https://nordbase.nordcraft.site) template.
 
-Connecting to services offers several advantages:
+## Move an API off a service
 
-- **Reduced configuration time**: Automatically populate API endpoints with correct paths and parameters
-- **Consistency**: Ensure proper formatting for requests based on the service's documentation
-- **Discovery**: Easily browse available endpoints without referring to external documentation
-- **Maintainability**: When your back-end service changes, you can update the connection in one place to be applied across all related APIs
-
-## Editing service endpoints
-
-When you create a new API via a service connection, Nordcraft automatically pre-fills the necessary information for that new API, including the URL path. When you create an API via a service connection, you may encounter a situation where you need to change the URL path of an API.
-
-Currently, is not possible to edit the URL path of an API linked to a service to point to a different service endpoint. However, to save you creating a brand new API, you can choose to detach the API from the service, which allows you to edit any part of the API connection. Click on the three dot menu to the top right of the API panel and click `Detach service`.
+APIs that were created from a service keep working, so you do not have to move them. If you want to remove a service from your project, detach its APIs first.
 
 ![The API panel is open. A Contentful service is connected. The three dot menu at the top right of the API panel has been clicked, revealing a menu with one option to click: detach service.|16/9](detach-service.webp 'Detach service')
+
+1. Click the [kbd]Services[kbd] button in the left sidebar, right-click the service and select **Find references** to see which APIs use it
+2. Open each API, click the three dot menu in the top right of the API panel and select **Detach service**
+3. When no APIs use the service, right-click it in the sidebar and select **Delete**
+
+Detaching only removes the link between the API and the service. The API keeps its URL, headers, parameters and body, and you can edit all of them, including the URL path.
+
+## Manage existing services
+
+The following applies to projects that already have at least one service.
+
+### Use a service in an API
+
+1. When [creating a new API](/connecting-data/working-with-apis#connect-a-new-api), find your service in the **Services** section
+2. Choose an endpoint, if the service lists them
+3. Adjust the pre-filled request details as needed
+
+You cannot edit the URL path of an API while it is linked to a service. To change it, [detach the API](#move-an-api-off-a-service).
+
+### Edit a service
+
+![The edit service dialog is open for an OpenAPI service named Custom. Below the name there are two input fields for a base URL and a docs URL. These values can also be defined via formulas, indicated by the fx buttons to the right of each input. The top of the dialog has buttons to delete the service, test the connection and confirm the changes. The image is annotated with numbers that relate to the text below.|16/9](configure-custom-service.webp 'Edit a service')
+
+Click the [kbd]Services[kbd] button in the left sidebar and select a service to edit its name **(1)** and connection settings **(2)**:
+
+- **Supabase**: Click [kbd]Connect Supabase[kbd] to sign in and pick a project. Supabase does not expose its OpenAPI documentation publicly, so Nordcraft needs you to sign in to read your endpoints. The sign-in is stored in a cookie in your browser. To use GraphQL, [enable the GraphQL extension](https://supabase.com/docs/guides/database/extensions/pg_graphql#enable-the-extension) and [allow introspection queries](https://github.com/orgs/supabase/discussions/46320).
+- **Xano**: Set the **Base URL** of your API group. In Xano, select **API** in the left menu, choose the API group and click [kbd]Copy base URL[kbd]. The group's **Swagger (OpenAPI) Documentation** setting must be **Public** for Nordcraft to read your endpoints.
+- **OpenAPI (custom)**: Set the **Base URL** that applies to all paths, and the **Docs URL** of the OpenAPI JSON specification file. Versions 2 and 3 of the [OpenAPI Specification](https://swagger.io/resources/open-api/) are supported.

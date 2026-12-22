@@ -35,4 +35,4 @@ The following pages in this section cover the specific aspects of working with e
 - [Authentication](/connecting-data/authentication): Securing data access
 - [Streaming](/connecting-data/streaming): Working with real-time data
 - [Advanced API features](/connecting-data/advanced-api-features): Additional configuration options
-- [Services](/connecting-data/services): Connecting to specialized back-end providers
+- [Services (deprecated)](/connecting-data/services): Managing existing services and moving away from them
