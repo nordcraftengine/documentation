@@ -45,6 +45,22 @@ Then authenticate the server:
 3. Select `nordcraft` and choose **Authenticate**.
 4. Sign in to Nordcraft and approve access in the browser.
 
+To use every Nordcraft tool without approving each one, add the following settings to `~/.claude/settings.json`. If the file already has a `permissions.allow` list, add the rule to that list.
+
+```json
+{
+  "permissions": {
+    "allow": ["mcp__nordcraft__*"]
+  }
+}
+```
+
+These settings assume that the server is named `nordcraft`, as in the setup commands on this page.
+
+:::warning
+This also allows edits and deletions without asking you first.
+:::
+
 ### Claude Desktop
 
 Claude Desktop uses a custom connector to connect to MCP servers. Do not add the Nordcraft server to `claude_desktop_config.json`.
@@ -54,6 +70,49 @@ Claude Desktop uses a custom connector to connect to MCP servers. Do not add the
 3. Enter `https://mcp.nordcraft.com` as the server address.
 4. Add the connector, select **Connect**, and approve access in the browser.
 5. Enable the connector for the conversations where you want to use it.
+
+### Codex
+
+Run the following command in your terminal:
+
+```bash
+codex mcp add nordcraft --url https://mcp.nordcraft.com
+```
+
+A browser window opens. Sign in to Nordcraft and approve access. If the browser does not open, run:
+
+```bash
+codex mcp login nordcraft
+```
+
+You can check the connection by running:
+
+```bash
+codex mcp list
+```
+
+Alternatively, add the following settings to `~/.codex/config.toml` and then run the login command above:
+
+```toml
+[mcp_servers.nordcraft]
+url = "https://mcp.nordcraft.com"
+```
+
+The Codex desktop app and IDE extension use the same configuration.
+
+By default, Codex does not ask before using tools that only read. To stop it from asking for the other tools too, add the last line below to the Nordcraft block in `~/.codex/config.toml`:
+
+```toml
+[mcp_servers.nordcraft]
+url = "https://mcp.nordcraft.com"
+default_tools_approval_mode = "approve"
+```
+
+These settings assume that the server is named `nordcraft`, as in the setup commands on this page.
+
+:::warning
+This also allows edits and deletions without asking you first.
+:::
 
 ### VS Code with GitHub Copilot
 
@@ -136,6 +195,8 @@ opencode mcp list
 
 If OpenCode reports that Nordcraft needs authentication, open OpenCode, run `/mcps`, select `nordcraft`, and sign in to Nordcraft in the browser.
 
+By default, OpenCode uses the tools without asking you first. If you want to be asked, see the [OpenCode permissions documentation](https://opencode.ai/docs/permissions/).
+
 ## Get started
 
 Once the connection is ready, you can use the tools you already know. You do not need to enter a tool name or remember its settings.
@@ -195,7 +256,7 @@ A branch name must start with a lowercase letter. It can contain lowercase lette
 | `files_read`     | Reads a project file and returns it in a format that is easy for AI to understand. | The project, branch, and file                     |
 | `files_edit`     | Makes a change to one new or existing file and saves it to the branch.             | The project, branch, and requested change         |
 | `files_rename`   | Renames a component, page, formula, or action within its folder.                   | The project, branch, file, and new name           |
-| `files_delete`   | Removes a component, page, formula, or action from a project.                      | The project, branch, and file to delete           |
+| `files_delete`   | Removes a component, page, formula, action, or route from a project.               | The project, branch, and file to delete           |
 | `files_validate` | Checks one or more project files for issues.                                       | The project, branch, and files to check           |
 
 The AI tool handles the file locations and edit format for you. To point it to a specific file, you can describe the folder and name, such as `components/Header`. File searches are case-sensitive.
@@ -249,3 +310,71 @@ Keep the connection safe by following these guidelines:
 - Do not commit passwords, access tokens, or other secrets to source control.
 - Do not store passwords, access tokens, or other secrets in Nordcraft project files.
 - Disconnect the server from your AI tool when you no longer need it.
+
+## Troubleshooting
+
+### Your AI tool can't connect, or shows “Unauthorized”
+
+Disconnect the Nordcraft server in your AI tool, connect it again, and sign in to Nordcraft.
+
+If that does not help, check that the server address is exactly `https://mcp.nordcraft.com`. You can find the setup steps for each tool under [Connect your AI tool](#connect-your-ai-tool).
+
+### The approval page has expired
+
+Go back to your AI tool and connect again. You have 10 minutes to approve a connection.
+
+### “The Nordcraft MCP server has moved”
+
+Remove the Nordcraft server from your AI tool and add it again with `https://mcp.nordcraft.com`. You see this message when your AI tool uses an old address.
+
+### A project or branch “does not exist, or you don't have access to it”
+
+Ask your AI tool which Nordcraft account it is connected to. It may be a different account than you expect.
+
+If the account is correct, check the following:
+
+- Your AI tool uses the project's short ID, not its name.
+- The branch name is spelled correctly.
+- You have access to the project. If someone else owns it, ask them for access in Nordcraft.
+
+### “Token missing required scope” or “Token does not have access to project”
+
+Disconnect the Nordcraft server in your AI tool, connect it again, and approve the access your AI tool should have. You see these messages when the connection was not given the permission or project it needs.
+
+### “The AI can't save to the main branch”
+
+Ask your AI tool to create a branch and make the change there. The `main` branch is read-only for AI tools.
+
+### Only part of a change was saved
+
+Ask your AI tool to fix the parts that could not be applied, send them again, and then validate the file. The reply to your AI tool lists those parts and explains why they failed.
+
+### An image won't upload
+
+Check that the image is a PNG, JPEG, GIF, WebP, or SVG file and no larger than 10 MB.
+
+Your AI tool must also be able to run commands on your computer to upload a file. If it cannot, upload the image in the Nordcraft editor, or give your AI tool a public link to the image.
+
+### New tools or changes don't show up
+
+Reconnect the Nordcraft server or start a new conversation. Your AI tool may be using a saved list of tools.
+
+### Your AI tool asks for approval on every action
+
+Check if your AI tool lets you always allow a Nordcraft tool. Many do, either on the approval prompt itself or in the settings. The [setup sections](#connect-your-ai-tool) show the setting for some AI tools. Approval prompts come from your AI tool, not from Nordcraft.
+
+Start with the tools that only read, such as `files_read`, `files_search`, and `diff`.
+
+:::warning
+If you always allow tools like `files_edit`, `files_delete`, `files_rename`, and `sync_from_main`, changes to a branch happen without asking you first.
+:::
+
+### Still need help?
+
+Ask in the [Help Forum](https://forum.nordcraft.com/) or email [hello@nordcraft.com](mailto:hello@nordcraft.com). Include the following:
+
+- The name of your AI tool
+- The project's short ID
+- The error message
+
+Never share a password or access token.
